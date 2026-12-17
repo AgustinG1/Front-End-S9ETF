@@ -1,0 +1,35 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply bg-papel text-tinta antialiased;
+  }
+
+  :focus-visible {
+    @apply outline outline-2 outline-offset-4 outline-arcilla;
+  }
+
+  nav a {
+    @apply flex-1 border-b-2 border-transparent px-3 py-2.5 text-center text-sm font-semibold text-white/85 hover:text-dorado focus-visible:outline-dorado;
+  }
+
+  nav a[aria-current] {
+    @apply border-dorado text-dorado;
+  }
+
+  h2 {
+    @apply font-serif text-3xl tracking-tight sm:text-4xl;
+  }
+
+  main a {
+    @apply font-medium text-tinta underline decoration-arcilla/50 underline-offset-4 hover:text-arcilla hover:decoration-current;
+  }
+}
+
+@layer components {
+  .ficha {
+    @apply rounded-xl border border-borde bg-white p-5 shadow-[0_2px_5px_rgba(46,34,18,0.04)];
+  }
+}
